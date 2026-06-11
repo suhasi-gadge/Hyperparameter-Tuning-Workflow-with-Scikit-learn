@@ -1,0 +1,3 @@
+GitHub Repository Link: <https://github.com/suhasi-gadge/Hyperparameter-Tuning-Workflow-with-Scikit-learn>
+
+This repository contains hyperparameter_tuning_workflow.ipynb, which implements a complete scikit-learn hyperparameter tuning workflow using the public Breast Cancer Wisconsin Diagnostic Dataset. The notebook uses preprocessing, RandomizedSearchCV with stratified 5-fold cross-validation, and evaluates the optimized SVC model on a held-out test set with accuracy, precision, recall, F1-score, ROC-AUC, confusion matrix, and classification report.
